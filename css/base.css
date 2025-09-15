@@ -1,0 +1,30 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: var(--font-family);
+  list-style: none;
+  text-decoration: none;
+  scroll-behavior: smooth;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  height: 100dvh;
+  overflow-y: auto;
+  color: var(--primary-color-text);
+  background-color: var(--color-background);
+}
+
+body:has(.nav__input:checked) {
+  overflow: hidden;
+}
+
+button {
+  all: unset;
+}
+
+a {
+  color: var(--primary-color-text);
+}

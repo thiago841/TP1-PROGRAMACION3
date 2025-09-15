@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>¡Contactanos! | DulceMiga</title>
+    <link rel="stylesheet" href="../css/styles.css" />
+  </head>
+  <body>
+    <header class="header header__equipo">
+      <nav class="nav">
+        <h2>Dulce Miga</h2>
+        <label class="nav__toggle">
+          <input type="checkbox" class="nav__input" id="menu__input" />
+        </label>
+        <ul class="nav__links">
+          <li><a href="../index.html">Inicio</a></li>
+          <li><a href="./products.html">Productos</a></li>
+          <li><a href="./equipo.html">Equipo</a></li>
+          <li><a href="./contact.html">Contacto</a></li>
+        </ul>
+      </nav>
+    </header>
+    <main>
+      <section class="contact__hero">
+        <h1>¡Contactanos!</h1>
+      </section>
+      <section class="contact__form">
+        <form>
+          <fieldset class="contact__form-fieldset">
+            <label for="name">Nombre y Apellido:</label>
+            <input
+              type="text"
+              required
+              placeholder="Juan Perez"
+              id="name"
+              autocomplete="name, family-name"
+            />
+            <label for="email">Email:</label>
+            <input
+              type="email"
+              required
+              placeholder="juanperez@gmail.com"
+              id="email"
+              autocomplete="email"
+            />
+            <label for="tel">Teléfono:</label>
+            <input
+              type="tel"
+              required
+              pattern="[0-9]*"
+              placeholder="1234567890"
+              id="tel"
+              autocomplete="tel"
+            />
+            <label for="asunto">Asunto:</label>
+            <select name="asunto" id="asunto" required>
+              <option value="">Selecciona un asunto...</option>
+              <option value="1">Quiero hacer un reclamo</option>
+              <option value="2">Unirme al equipo</option>
+              <option value="3">Compra mayorista</option>
+            </select>
+            <label for="message">Mensaje:</label>
+            <textarea
+              name="message"
+              cols="30"
+              rows="5"
+              required
+              placeholder="Mensaje"
+              id="message"
+            ></textarea>
+            <button type="submit">Enviar</button>
+          </fieldset>
+        </form>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>&copy; 2025 Dulce Miga. Todos los derechos reservados.</p>
+    </footer>
+  </body>
+</html>

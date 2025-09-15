@@ -1,0 +1,106 @@
+.section__team-hero {
+  color: var(--color-primary);
+  margin: 0 auto;
+  padding: 2rem 2rem;
+}
+
+.section__team-hero h3 {
+  font-weight: 300;
+  font-size: 1.5rem;
+
+  animation: FadeIn 2s ease;
+}
+
+.section__team-hero h1 {
+  font-size: 4.5rem;
+  line-height: 0.9;
+  opacity: 0;
+
+  animation: FadeIn 2s 0.5s ease both;
+}
+
+@keyframes FadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+/* MEMBERS CARDS*/
+
+.section__members {
+  padding-bottom: 3rem;
+
+  animation: FadeIn 2s 1s ease both;
+}
+
+.members__grid {
+  display: flex;
+  gap: 2rem;
+  flex-wrap: wrap;
+  padding: 0 3.5rem;
+}
+
+.members__card {
+  flex: 1 1 250px;
+  border: 1px solid var(--color-primary);
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.members__card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  object-position: center;
+
+  transition: transform 0.3s ease;
+}
+
+.members__info {
+  padding: 1rem 1.5rem;
+  text-align: left;
+}
+
+.members__name {
+  font-size: 1.2rem;
+  color: var(--color-primary);
+}
+.members__description {
+  font-size: 0.9rem;
+  color: var(--secondary-color-text);
+  margin-top: 1rem;
+}
+
+.members__card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.4);
+}
+
+.members__card:hover img {
+  transform: scale(1.05);
+}
+
+@media (width >= 768px) {
+  .section__team-hero {
+    margin: 0 auto;
+    text-align: center;
+  }
+
+  .members__card img {
+    height: 250px;
+    object-position: center;
+  }
+}
+@media (width<=320px) {
+  .section__team-hero h3 {
+    font-size: 1rem;
+  }
+  .section__team-hero h1 {
+    font-size: 4rem;
+  }
+}

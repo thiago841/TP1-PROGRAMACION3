@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>DulceMiga | Pastelería Artesanal</title>
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <header class="header">
+      <nav class="nav">
+        <h2>Dulce Miga</h2>
+        <label class="nav__toggle">
+          <input type="checkbox" class="nav__input" id="menu__input" />
+        </label>
+        <ul class="nav__links">
+          <li><a href="./index.html">Inicio</a></li>
+          <li><a href="./pages/products.html">Productos</a></li>
+          <li><a href="./pages/equipo.html">Equipo</a></li>
+          <li><a href="./pages/contact.html">Contacto</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero__content">
+          <h1 class="hero__title">DULCE <br />MIGA</h1>
+          <a href="#section__destacados" class="hero__button">Ver Destacados</a>
+          <img class="hero__arrow" src="./img/arrow_down.svg" alt="" />
+        </div>
+      </section>
+
+      <section id="section__destacados" class="section__destacados">
+        <h2 class="section__title">DESTACADOS</h2>
+        <div class="products__grid">
+          <div class="product__card">
+            <img
+              src="./img/img-torta-chocolate.webp"
+              alt="Pastel de chocolate"
+              class="product__image"
+              width="200px"
+            />
+
+            <div class="product__info">
+              <h3 class="product__name">Pastel de Chocolate</h3>
+              <p class="product__description">
+                Delicioso pastel de chocolate con cobertura de ganache.
+              </p>
+              <a href="#" class="product__detail">Detalle</a>
+            </div>
+          </div>
+
+          <div class="product__card">
+            <img src="./img/rogel.jpg" alt="Rogel" width="200px" />
+
+            <div class="product__info">
+              <h3 class="product__name">Rogel</h3>
+              <p class="product__description">
+                Clásico rogel con capas de dulce de leche y merengue.
+              </p>
+              <a href="#" class="product__detail">Detalle</a>
+            </div>
+          </div>
+
+          <div class="product__card">
+            <img
+              src="./img/cheesecake.webp"
+              alt="Tarta de frutas"
+              width="200px"
+            />
+            <div class="product__info">
+              <h3 class="product__name">Cheesecake</h3>
+              <p class="product__description">
+                Fresca torta de frutos rojos con queso crema y base de
+                galletitas.
+              </p>
+              <a href="#" class="product__detail">Detalle</a>
+            </div>
+          </div>
+          <div class="product__card">
+            <img
+              src="./img/cupcakes.webp"
+              alt="Cupcakes surtidos"
+              width="200px"
+            />
+            <div class="product__info">
+              <h3 class="product__name">Cupcakes Surtidos</h3>
+              <p class="product__description">
+                Variedad de cupcakes con diferentes sabores y decoraciones.
+              </p>
+              <a href="#" class="product__detail">Detalle</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>&copy; 2025 Dulce Miga. Todos los derechos reservados.</p>
+    </footer>
+  </body>
+</html>
