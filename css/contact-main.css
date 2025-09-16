@@ -8,11 +8,15 @@
 .contact__hero h1 {
   font-size: 3rem;
   line-height: 0.9;
+  opacity: 0;
+  animation: FadeIn 2s ease both;
 }
 
 .contact__form {
   padding: 0 3rem 2rem 3rem;
   text-align: center;
+  opacity: 0;
+  animation: FadeIn 2s 0.5s ease both;
 }
 
 .contact__form-fieldset {
@@ -63,6 +67,13 @@
 }
 
 .contact__form input:hover,
-.contact__form textarea:hover {
+.contact__form textarea:hover,
+.contact__form select:hover {
   box-shadow: 0 0 8px rgba(0, 0, 0, 0.3) inset;
+}
+
+@media (width <= 400px) {
+  .contact__hero h1 {
+    font-size: 2rem;
+  }
 }

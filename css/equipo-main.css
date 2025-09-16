@@ -96,7 +96,7 @@
     object-position: center;
   }
 }
-@media (width<=320px) {
+@media (width<=350px) {
   .section__team-hero h3 {
     font-size: 1rem;
   }

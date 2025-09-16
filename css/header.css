@@ -10,7 +10,7 @@
   --transform-menu: translate(-100%);
 }
 
-.header__equipo {
+.header__fondo {
   background-color: var(--color-primary);
   position: unset;
 }

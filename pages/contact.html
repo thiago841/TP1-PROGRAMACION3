@@ -3,11 +3,12 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" href="../img/favicon.svg" />
     <title>¡Contactanos! | DulceMiga</title>
     <link rel="stylesheet" href="../css/styles.css" />
   </head>
   <body>
-    <header class="header header__equipo">
+    <header class="header header__fondo">
       <nav class="nav">
         <h2>Dulce Miga</h2>
         <label class="nav__toggle">
@@ -40,7 +41,7 @@
             <input
               type="email"
               required
-              placeholder="juanperez@gmail.com"
+              placeholder="juanperez@example.com"
               id="email"
               autocomplete="email"
             />
@@ -66,7 +67,7 @@
               cols="30"
               rows="5"
               required
-              placeholder="Mensaje"
+              placeholder="Escribe tu mensaje aquí..."
               id="message"
             ></textarea>
             <button type="submit">Enviar</button>
@@ -76,6 +77,26 @@
     </main>
 
     <footer class="footer">
+      <div class="footer__content">
+        <h2>Dulce Miga</h2>
+        <div class="footer__contact">
+          <h3>CONTACTO</h3>
+          <p>+54 9 11 3333-3333</p>
+          <p>dulcemiga@gmail.com</p>
+          <p>Calle Falsa 123, Buenos Aires, Argentina</p>
+          <div class="footer__social">
+            <a href="#"
+              ><img
+                src="../img/icon-instagram.svg"
+                alt="Instagram"
+                width="20px"
+            /></a>
+            <a href="#"
+              ><img src="../img/icon-facebook.svg" alt="Facebook" width="20px"
+            /></a>
+          </div>
+        </div>
+      </div>
       <p>&copy; 2025 Dulce Miga. Todos los derechos reservados.</p>
     </footer>
   </body>

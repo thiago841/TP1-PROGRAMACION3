@@ -1,9 +1,11 @@
 .hero {
   height: 100dvh;
-  background-image: url(../img/DSC07892.jpg);
+  background-image: url(../img/rogel-completo.jpg);
   background-size: cover;
   background-position: center;
   text-align: center;
+
+  animation: FadeIn 2s ease;
 }
 
 .hero__content {
@@ -21,11 +23,9 @@
   font-size: 4rem;
   line-height: 1;
   text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
-}
+  opacity: 0;
 
-.hero__subtitle {
-  font-size: 1.5rem;
-  text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.3);
+  animation: FadeIn 2s 0.4s ease both;
 }
 
 .hero__button {
@@ -36,6 +36,8 @@
   border-radius: 25px;
   background-color: var(--color-primary);
   font-weight: 500;
+  opacity: 0;
+  animation: FadeIn 2s 0.8s ease both;
 
   transition: all 0.5s ease;
 }
@@ -118,22 +120,22 @@
   transition: transform 0.3s ease;
 }
 
-.product__info {
+.product__card-info {
   padding: 0 1.5rem;
   text-align: left;
 }
 
-.product__name {
+.product__card-name {
   font-size: 1.2rem;
   margin: 1rem 0;
   color: var(--color-primary);
 }
-.product__description {
+.product__card-description {
   font-size: 0.9rem;
   color: var(--secondary-color-text);
   margin-top: 1rem;
 }
-.product__detail {
+.product__card-detail {
   display: inline-block;
   padding: 0.5rem 1rem;
   border-radius: 25px;
@@ -146,7 +148,7 @@
 
   transition: all 0.3s ease;
 }
-.product__detail:hover {
+.product__card-detail:hover {
   background-color: var(--color-primary);
   color: var(--primary-color-text);
 }

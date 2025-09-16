@@ -3,11 +3,12 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" href="../img/favicon.svg" />
     <title>Productos | DulceMiga</title>
     <link rel="stylesheet" href="../css/styles.css" />
   </head>
   <body>
-    <header class="header">
+    <header class="header header__fondo">
       <nav class="nav">
         <h2>Dulce Miga</h2>
         <label class="nav__toggle">
@@ -23,11 +24,134 @@
     </header>
     <main>
       <section class="section__products">
-        <div class="products"></div>
+        <div class="products" id="brownie">
+          <div class="product__info">
+            <h3 class="product__name">BROWNIE</h3>
+            <div class="product__line"></div>
+            <p class="product__description">
+              dulce de leche, merengue, frutos rojos, chocolate, frambuesa,
+              arándanos, avellanas, brownie húmedo, cremoso, suave, intenso.
+            </p>
+            <div class="product__line"></div>
+            <p class="product__price">Precio: $25.000</p>
+          </div>
+          <img
+            src="../img/brownie-porcion.jpg"
+            alt="Brownie"
+            class="product__image"
+          />
+        </div>
+
+        <div class="products reverse" id="rogel">
+          <div class="product__info">
+            <h3 class="product__name">ROGEL</h3>
+            <div class="product__line"></div>
+            <p class="product__description">
+              capas finas, dulce de leche, merengue italiano, crocante,
+              horneado, textura múltiple, clásico argentino, adictivo.
+            </p>
+            <div class="product__line"></div>
+            <p class="product__price">Precio: $22.000</p>
+          </div>
+          <img src="../img/rogel.jpg" alt="Rogel" class="product__image" />
+        </div>
+
+        <div class="products" id="lime-pie">
+          <div class="product__info">
+            <h3 class="product__name">LIME PIE</h3>
+            <div class="product__line"></div>
+            <p class="product__description">
+              lima, cremoso, refrescante, base de galleta, merengue, textura
+              suave, cítrico, dulce, equilibrado, clásico, veraniego.
+            </p>
+            <div class="product__line"></div>
+            <p class="product__price">Precio: $24.000</p>
+          </div>
+          <img
+            src="../img/key-limepie-porcion.jpg"
+            alt="Lime Pie"
+            class="product__image"
+          />
+        </div>
+
+        <div class="products reverse" id="red-velvet">
+          <div class="product__info">
+            <h3 class="product__name">RED VELVET</h3>
+            <div class="product__line"></div>
+            <p class="product__description">
+              vainilla, chocolate, buttermilk, cream cheese frosting, suave,
+              aterciopelado, color rojo, capas esponjosas, clásico, indulgente.
+            </p>
+            <div class="product__line"></div>
+            <p class="product__price">Precio: $28.000</p>
+          </div>
+          <img
+            src="../img/redvelvet-porcion.jpg"
+            alt="Red Velvet"
+            class="product__image"
+          />
+        </div>
+
+        <div class="products" id="amanda">
+          <div class="product__info">
+            <h3 class="product__name">AMANDA</h3>
+            <div class="product__line"></div>
+            <p class="product__description">
+              chocolate, avellanas, praliné, crema de mantequilla, bizcocho
+              húmedo, trufa, crocante, láminas de oro, elegante, intenso.
+            </p>
+            <div class="product__line"></div>
+            <p class="product__price">Precio: $30.000</p>
+          </div>
+          <img
+            src="../img/torta-amanda-porcion.jpg"
+            alt="Amanda"
+            class="product__image"
+          />
+        </div>
+
+        <div class="products reverse" id="cheesecake">
+          <div class="product__info">
+            <h3 class="product__name">CHEESECAKE</h3>
+            <div class="product__line"></div>
+            <p class="product__description">
+              queso crema, frutos rojos, base de galleta, vainilla, limón,
+              cremoso, suave, arándanos, frambuesa, textura sedosa, dulce,
+              tangy.
+            </p>
+            <div class="product__line"></div>
+            <p class="product__price">Precio: $25.000</p>
+          </div>
+          <img
+            src="../img/cheesecake-porcion.jpg"
+            alt="Cheesecake"
+            class="product__image"
+          />
+        </div>
       </section>
     </main>
 
     <footer class="footer">
+      <div class="footer__content">
+        <h2>Dulce Miga</h2>
+        <div class="footer__contact">
+          <h3>CONTACTO</h3>
+          <p>+54 9 11 3333-3333</p>
+          <p>dulcemiga@gmail.com</p>
+          <p>Calle Falsa 123, Buenos Aires, Argentina</p>
+          <div class="footer__social">
+            <a href="#"
+              ><img
+                src="../img/icon-instagram.svg"
+                alt="Instagram"
+                width="20px"
+            /></a>
+            <a href="#"
+              ><img src="../img/icon-facebook.svg" alt="Facebook" width="20px"
+            /></a>
+          </div>
+        </div>
+      </div>
       <p>&copy; 2025 Dulce Miga. Todos los derechos reservados.</p>
     </footer>
   </body>
